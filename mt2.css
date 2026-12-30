@@ -1,0 +1,37 @@
+h1{
+    color:rgb(32, 22, 22);
+     text-align:center;
+}
+
+hr{
+    text-decoration:bold;}
+.section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.section img {
+    margin-right:10px;
+    width: 250px;
+    height: 250px;
+    border:10px;
+}
+footer {
+    background-color: #211f1f;
+    color: white;
+    text-align: center;
+
+    
+ 
+}
+
+footer h3 {
+    color: white;
+    font-size: 25px;
+}
+
+footer p {
+    font-size: 15px;
+}
